@@ -1,0 +1,17 @@
+
+# Gradle cache and build output
+.gradle/
+**/.gradle/
+**/build/
+
+# Local Android Studio configuration
+.idea/
+*.iml
+.kotlin/
+
+# Local machine configuration
+local.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db

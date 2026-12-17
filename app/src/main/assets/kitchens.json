@@ -1,0 +1,566 @@
+[
+  {
+    "id": 1,
+    "name": "Amma's Kitchen",
+    "cuisine": "North Indian",
+    "price": 85,
+    "isVeg": true,
+    "rating": 4.8,
+    "description": "Homestyle dal, seasonal sabzi and soft rotis.",
+    "weeklyMenu": [
+      {
+        "day": "Monday",
+        "lunch": "Dal tadka, jeera rice, roti",
+        "dinner": "Methi aloo, moong dal, phulka"
+      },
+      {
+        "day": "Tuesday",
+        "lunch": "Paneer bhurji, roti, salad",
+        "dinner": "Vegetable khichdi, cucumber raita"
+      },
+      {
+        "day": "Wednesday",
+        "lunch": "Chole, rice, pickle",
+        "dinner": "Paneer tikka masala, roti"
+      },
+      {
+        "day": "Thursday",
+        "lunch": "Aloo gobi, dal, roti",
+        "dinner": "Lauki chana dal, jeera rice"
+      },
+      {
+        "day": "Friday",
+        "lunch": "Veg pulao, raita",
+        "dinner": "Stuffed capsicum, dal, roti"
+      },
+      {
+        "day": "Saturday",
+        "lunch": "Rajma chawal",
+        "dinner": "Vegetable daliya, curd"
+      },
+      {
+        "day": "Sunday",
+        "lunch": "Seasonal thali",
+        "dinner": "Kadhi, steamed rice, papad"
+      }
+    ],
+    "imageName": "kitchen_amma"
+  },
+  {
+    "id": 2,
+    "name": "The Punjabi Pot",
+    "cuisine": "Punjabi",
+    "price": 110,
+    "isVeg": true,
+    "rating": 4.7,
+    "description": "A hearty Punjabi thali made fresh each morning.",
+    "weeklyMenu": [
+      {
+        "day": "Monday",
+        "lunch": "Kadhi pakora, rice",
+        "dinner": "Paneer do pyaza, tandoori roti"
+      },
+      {
+        "day": "Tuesday",
+        "lunch": "Chole bhature-style thali",
+        "dinner": "Punjabi mix veg, dal, roti"
+      },
+      {
+        "day": "Wednesday",
+        "lunch": "Sarson saag, makki roti",
+        "dinner": "Dal fry, jeera rice, salad"
+      },
+      {
+        "day": "Thursday",
+        "lunch": "Dal makhani, rice",
+        "dinner": "Aloo matar, phulka"
+      },
+      {
+        "day": "Friday",
+        "lunch": "Amritsari chana, roti",
+        "dinner": "Chana dal, bhindi masala, roti"
+      },
+      {
+        "day": "Saturday",
+        "lunch": "Paneer masala, roti",
+        "dinner": "Matar paneer, rice"
+      },
+      {
+        "day": "Sunday",
+        "lunch": "Punjabi kadhi, rice",
+        "dinner": "Seasonal Punjabi thali"
+      }
+    ],
+    "imageName": "kitchen_punjabi"
+  },
+  {
+    "id": 3,
+    "name": "Coastal Curry House",
+    "cuisine": "South Indian",
+    "price": 125,
+    "isVeg": false,
+    "rating": 4.6,
+    "description": "Coastal-inspired meals with rice and curry.",
+    "weeklyMenu": [
+      {
+        "day": "Monday",
+        "lunch": "Lemon rice, veg poriyal",
+        "dinner": "Tomato rasam, rice, beans poriyal"
+      },
+      {
+        "day": "Tuesday",
+        "lunch": "Fish curry, rice",
+        "dinner": "Kerala fish curry, matta rice"
+      },
+      {
+        "day": "Wednesday",
+        "lunch": "Sambar rice",
+        "dinner": "Vegetable kurma, appam"
+      },
+      {
+        "day": "Thursday",
+        "lunch": "Coconut chicken curry, rice",
+        "dinner": "Chicken pepper fry, rice"
+      },
+      {
+        "day": "Friday",
+        "lunch": "Curd rice, veg fry",
+        "dinner": "Drumstick sambar, rice"
+      },
+      {
+        "day": "Saturday",
+        "lunch": "Pepper fish, rice",
+        "dinner": "Prawn masala, steamed rice"
+      },
+      {
+        "day": "Sunday",
+        "lunch": "Veg stew, appam",
+        "dinner": "Idiyappam, vegetable stew"
+      }
+    ],
+    "imageName": "kitchen_coastal"
+  },
+  {
+    "id": 4,
+    "name": "Green Bowl Kitchen",
+    "cuisine": "Healthy",
+    "price": 95,
+    "isVeg": true,
+    "rating": 4.9,
+    "description": "Balanced vegetarian bowls and wholesome sides.",
+    "weeklyMenu": [
+      {
+        "day": "Monday",
+        "lunch": "Quinoa khichdi, salad",
+        "dinner": "Roasted vegetable quinoa bowl"
+      },
+      {
+        "day": "Tuesday",
+        "lunch": "Paneer grain bowl",
+        "dinner": "Tofu stir-fry, brown rice"
+      },
+      {
+        "day": "Wednesday",
+        "lunch": "Chickpea salad bowl",
+        "dinner": "Lentil soup, whole-wheat toast"
+      },
+      {
+        "day": "Thursday",
+        "lunch": "Dal, brown rice, greens",
+        "dinner": "Paneer and spinach bowl"
+      },
+      {
+        "day": "Friday",
+        "lunch": "Vegetable millet bowl",
+        "dinner": "Millet dosa, coconut chutney"
+      },
+      {
+        "day": "Saturday",
+        "lunch": "Moong dal khichdi",
+        "dinner": "Sweet potato chickpea bowl"
+      },
+      {
+        "day": "Sunday",
+        "lunch": "Seasonal nourish bowl",
+        "dinner": "Vegetable soup, multigrain khichdi"
+      }
+    ],
+    "imageName": "kitchen_green_bowl"
+  },
+  {
+    "id": 5,
+    "name": "Bengal Bites",
+    "cuisine": "Bengali",
+    "price": 120,
+    "isVeg": false,
+    "rating": 4.5,
+    "description": "Traditional Bengali flavours and daily specials.",
+    "weeklyMenu": [
+      {
+        "day": "Monday",
+        "lunch": "Dal tadka, jeera rice, roti",
+        "dinner": "Shukto, rice, moong dal"
+      },
+      {
+        "day": "Tuesday",
+        "lunch": "Paneer bhurji, roti, salad",
+        "dinner": "Aloo posto, luchi, cholar dal"
+      },
+      {
+        "day": "Wednesday",
+        "lunch": "Chole, rice, pickle",
+        "dinner": "Bengali egg curry, rice"
+      },
+      {
+        "day": "Thursday",
+        "lunch": "Aloo gobi, dal, roti",
+        "dinner": "Mixed vegetable ghonto, roti"
+      },
+      {
+        "day": "Friday",
+        "lunch": "Veg pulao, raita",
+        "dinner": "Chingri malai curry, rice"
+      },
+      {
+        "day": "Saturday",
+        "lunch": "Rajma chawal",
+        "dinner": "Begun bhaja, dal, rice"
+      },
+      {
+        "day": "Sunday",
+        "lunch": "Seasonal thali",
+        "dinner": "Bengali fish curry, steamed rice"
+      }
+    ],
+    "imageName": "kitchen_bengal"
+  },
+  {
+    "id": 6,
+    "name": "The Millet Table",
+    "cuisine": "Healthy",
+    "price": 105,
+    "isVeg": true,
+    "rating": 4.7,
+    "description": "Millet-forward meals with fresh vegetables.",
+    "weeklyMenu": [
+      {
+        "day": "Monday",
+        "lunch": "Kadhi pakora, rice",
+        "dinner": "Bajra khichdi, kadhi"
+      },
+      {
+        "day": "Tuesday",
+        "lunch": "Chole bhature-style thali",
+        "dinner": "Palak paneer, jowar roti"
+      },
+      {
+        "day": "Wednesday",
+        "lunch": "Sarson saag, makki roti",
+        "dinner": "Vegetable dalia, curd"
+      },
+      {
+        "day": "Thursday",
+        "lunch": "Dal makhani, rice",
+        "dinner": "Lauki kofta, phulka"
+      },
+      {
+        "day": "Friday",
+        "lunch": "Amritsari chana, roti",
+        "dinner": "Moong dal cheela, mint curd"
+      },
+      {
+        "day": "Saturday",
+        "lunch": "Paneer masala, roti",
+        "dinner": "Millet pulao, raita"
+      },
+      {
+        "day": "Sunday",
+        "lunch": "Punjabi kadhi, rice",
+        "dinner": "Paneer bhurji, multigrain roti"
+      }
+    ],
+    "imageName": "kitchen_millet"
+  },
+  {
+    "id": 7,
+    "name": "Maa's Rasoi",
+    "cuisine": "North Indian",
+    "price": 90,
+    "isVeg": true,
+    "rating": 4.8,
+    "description": "Comforting everyday meals, just like home.",
+    "weeklyMenu": [
+      {
+        "day": "Monday",
+        "lunch": "Lemon rice, veg poriyal",
+        "dinner": "Aloo matar, roti, dal"
+      },
+      {
+        "day": "Tuesday",
+        "lunch": "Fish curry, rice",
+        "dinner": "Chicken curry, jeera rice"
+      },
+      {
+        "day": "Wednesday",
+        "lunch": "Sambar rice",
+        "dinner": "Bhindi masala, dal, phulka"
+      },
+      {
+        "day": "Thursday",
+        "lunch": "Coconut chicken curry, rice",
+        "dinner": "Egg curry, rice"
+      },
+      {
+        "day": "Friday",
+        "lunch": "Curd rice, veg fry",
+        "dinner": "Baingan bharta, roti"
+      },
+      {
+        "day": "Saturday",
+        "lunch": "Pepper fish, rice",
+        "dinner": "Chicken keema, peas pulao"
+      },
+      {
+        "day": "Sunday",
+        "lunch": "Veg stew, appam",
+        "dinner": "Seasonal North Indian thali"
+      }
+    ],
+    "imageName": "kitchen_maas_rasoi"
+  },
+  {
+    "id": 8,
+    "name": "Deccan Dabba",
+    "cuisine": "South Indian",
+    "price": 100,
+    "isVeg": true,
+    "rating": 4.6,
+    "description": "South Indian staples prepared in small batches.",
+    "weeklyMenu": [
+      {
+        "day": "Monday",
+        "lunch": "Quinoa khichdi, salad",
+        "dinner": "Rava dosa, sambar"
+      },
+      {
+        "day": "Tuesday",
+        "lunch": "Paneer grain bowl",
+        "dinner": "Andhra tomato pappu, rice"
+      },
+      {
+        "day": "Wednesday",
+        "lunch": "Chickpea salad bowl",
+        "dinner": "Vegetable uthappam, chutney"
+      },
+      {
+        "day": "Thursday",
+        "lunch": "Dal, brown rice, greens",
+        "dinner": "Lemon sevai, curd"
+      },
+      {
+        "day": "Friday",
+        "lunch": "Vegetable millet bowl",
+        "dinner": "Bisi bele bath"
+      },
+      {
+        "day": "Saturday",
+        "lunch": "Moong dal khichdi",
+        "dinner": "Pesarattu, ginger chutney"
+      },
+      {
+        "day": "Sunday",
+        "lunch": "Seasonal nourish bowl",
+        "dinner": "Vegetable kurma, appam"
+      }
+    ],
+    "imageName": "kitchen_deccan"
+  },
+  {
+    "id": 9,
+    "name": "Wok & Tiffin",
+    "cuisine": "Indo-Chinese",
+    "price": 115,
+    "isVeg": false,
+    "rating": 4.4,
+    "description": "A homestyle take on Indo-Chinese favourites.",
+    "weeklyMenu": [
+      {
+        "day": "Monday",
+        "lunch": "Dal tadka, jeera rice, roti",
+        "dinner": "Veg hakka noodles, manchurian"
+      },
+      {
+        "day": "Tuesday",
+        "lunch": "Paneer bhurji, roti, salad",
+        "dinner": "Chilli paneer, fried rice"
+      },
+      {
+        "day": "Wednesday",
+        "lunch": "Chole, rice, pickle",
+        "dinner": "Schezwan veg rice"
+      },
+      {
+        "day": "Thursday",
+        "lunch": "Aloo gobi, dal, roti",
+        "dinner": "Gobi manchurian, noodles"
+      },
+      {
+        "day": "Friday",
+        "lunch": "Veg pulao, raita",
+        "dinner": "Tofu in garlic sauce, rice"
+      },
+      {
+        "day": "Saturday",
+        "lunch": "Rajma chawal",
+        "dinner": "Veg momos, hot garlic soup"
+      },
+      {
+        "day": "Sunday",
+        "lunch": "Seasonal thali",
+        "dinner": "Stir-fried vegetables, noodles"
+      }
+    ],
+    "imageName": "kitchen_wok"
+  },
+  {
+    "id": 10,
+    "name": "Sattvik Meals",
+    "cuisine": "Jain",
+    "price": 100,
+    "isVeg": true,
+    "rating": 4.7,
+    "description": "Simple, thoughtfully prepared vegetarian meals.",
+    "weeklyMenu": [
+      {
+        "day": "Monday",
+        "lunch": "Kadhi pakora, rice",
+        "dinner": "Jain paneer curry, phulka"
+      },
+      {
+        "day": "Tuesday",
+        "lunch": "Chole bhature-style thali",
+        "dinner": "Jain dal, jeera rice"
+      },
+      {
+        "day": "Wednesday",
+        "lunch": "Sarson saag, makki roti",
+        "dinner": "Raw banana kofta, roti"
+      },
+      {
+        "day": "Thursday",
+        "lunch": "Dal makhani, rice",
+        "dinner": "Jain vegetable pulao, raita"
+      },
+      {
+        "day": "Friday",
+        "lunch": "Amritsari chana, roti",
+        "dinner": "Paneer capsicum, phulka"
+      },
+      {
+        "day": "Saturday",
+        "lunch": "Paneer masala, roti",
+        "dinner": "Jain moong khichdi, kadhi"
+      },
+      {
+        "day": "Sunday",
+        "lunch": "Punjabi kadhi, rice",
+        "dinner": "Seasonal Jain thali"
+      }
+    ],
+    "imageName": "kitchen_sattvik"
+  },
+  {
+    "id": 11,
+    "name": "Rajasthani Rasoi",
+    "cuisine": "Rajasthani",
+    "price": 130,
+    "isVeg": true,
+    "rating": 4.6,
+    "description": "Regional thalis with dal, bati-inspired sides.",
+    "weeklyMenu": [
+      {
+        "day": "Monday",
+        "lunch": "Lemon rice, veg poriyal",
+        "dinner": "Dal baati churma"
+      },
+      {
+        "day": "Tuesday",
+        "lunch": "Fish curry, rice",
+        "dinner": "Gatte ki sabzi, bajra roti"
+      },
+      {
+        "day": "Wednesday",
+        "lunch": "Sambar rice",
+        "dinner": "Ker sangri, rice"
+      },
+      {
+        "day": "Thursday",
+        "lunch": "Coconut chicken curry, rice",
+        "dinner": "Rajasthani kadhi, khichdi"
+      },
+      {
+        "day": "Friday",
+        "lunch": "Curd rice, veg fry",
+        "dinner": "Papad mangodi, roti"
+      },
+      {
+        "day": "Saturday",
+        "lunch": "Pepper fish, rice",
+        "dinner": "Panchmel dal, baati"
+      },
+      {
+        "day": "Sunday",
+        "lunch": "Veg stew, appam",
+        "dinner": "Jodhpuri vegetable pulao, raita"
+      }
+    ],
+    "imageName": "kitchen_rajasthani"
+  },
+  {
+    "id": 12,
+    "name": "Everyday Eats",
+    "cuisine": "Multi-cuisine",
+    "price": 80,
+    "isVeg": true,
+    "rating": 4.5,
+    "description": "Affordable daily meals with rotating variety.",
+    "weeklyMenu": [
+      {
+        "day": "Monday",
+        "lunch": "Quinoa khichdi, salad",
+        "dinner": "Vegetable pasta, garden salad"
+      },
+      {
+        "day": "Tuesday",
+        "lunch": "Paneer grain bowl",
+        "dinner": "Chickpea curry, brown rice"
+      },
+      {
+        "day": "Wednesday",
+        "lunch": "Chickpea salad bowl",
+        "dinner": "Paneer wrap, mint yogurt"
+      },
+      {
+        "day": "Thursday",
+        "lunch": "Dal, brown rice, greens",
+        "dinner": "Mushroom pulao, raita"
+      },
+      {
+        "day": "Friday",
+        "lunch": "Vegetable millet bowl",
+        "dinner": "Lentil bolognese, garlic toast"
+      },
+      {
+        "day": "Saturday",
+        "lunch": "Moong dal khichdi",
+        "dinner": "Vegetable biryani, cucumber raita"
+      },
+      {
+        "day": "Sunday",
+        "lunch": "Seasonal nourish bowl",
+        "dinner": "Seasonal balanced thali"
+      }
+    ],
+    "imageName": "kitchen_everyday"
+  }
+]
